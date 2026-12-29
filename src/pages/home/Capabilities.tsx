@@ -184,31 +184,45 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
                 </h3>
               </div>
 
-              {/* Desktop / Mobile Switch */}
+              {/* Desktop / Mobile Switch with Framer Motion sliding pill */}
               <div className="flex items-center gap-0.5 bg-neutral-100 border border-neutral-200/80 rounded-lg p-0.5 shrink-0">
                 <button
                   type="button"
                   onClick={() => setMobilePreview(false)}
                   aria-label="Desktop preview"
-                  className={`p-1.5 rounded-md transition-colors ${
+                  className={`relative p-1.5 rounded-md transition-colors cursor-pointer ${
                     !mobilePreview
-                      ? 'bg-white text-[#0d130d] shadow-xs'
+                      ? 'text-[#0d130d]'
                       : 'text-neutral-400 hover:text-neutral-700'
                   }`}
                 >
-                  <Monitor className="w-3.5 h-3.5" />
+                  {!mobilePreview && (
+                    <motion.span
+                      layoutId="viewport-toggle-pill"
+                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                      className="absolute inset-0 bg-white rounded-md shadow-xs"
+                    />
+                  )}
+                  <Monitor className="w-3.5 h-3.5 relative z-10" />
                 </button>
                 <button
                   type="button"
                   onClick={() => setMobilePreview(true)}
                   aria-label="Mobile preview"
-                  className={`p-1.5 rounded-md transition-colors ${
+                  className={`relative p-1.5 rounded-md transition-colors cursor-pointer ${
                     mobilePreview
-                      ? 'bg-white text-[#0d130d] shadow-xs'
+                      ? 'text-[#0d130d]'
                       : 'text-neutral-400 hover:text-neutral-700'
                   }`}
                 >
-                  <Smartphone className="w-3.5 h-3.5" />
+                  {mobilePreview && (
+                    <motion.span
+                      layoutId="viewport-toggle-pill"
+                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                      className="absolute inset-0 bg-white rounded-md shadow-xs"
+                    />
+                  )}
+                  <Smartphone className="w-3.5 h-3.5 relative z-10" />
                 </button>
               </div>
             </div>
