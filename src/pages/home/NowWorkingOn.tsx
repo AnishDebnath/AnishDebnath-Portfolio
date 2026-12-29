@@ -136,7 +136,7 @@ export const NowWorkingOnSection: React.FC<NowWorkingOnSectionProps> = ({ darkTh
                     className="w-full py-3 px-5 text-xs sm:text-sm mt-4"
                   >
                     <span>Live Preview</span>
-                    <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                    <ArrowUpRight className="w-4 h-4 group-hover:rotate-45 transition-transform duration-300" />
                   </DarkButton>
                 </motion.div>
 

@@ -109,8 +109,8 @@ export const Header: React.FC<HeaderProps> = ({ activeRoute, onNavigate }) => {
   return (
     <>
       {/* 1. TOP MAIN NAVBAR (Fixed at top position of page) */}
-      <header className="relative w-full z-40 bg-[#f5f5f5] py-3.5 border-b border-neutral-200/60">
-        <div className="max-w-[1120px] mx-auto px-4 sm:px-6 flex items-center justify-between">
+      <header className="relative w-full z-40 bg-[#f5f5f5] py-2 border-b border-neutral-200/60">
+        <div className="max-w-[1120px] mx-auto px-3 sm:px-4 flex items-center justify-between">
 
           {/* Left: Avatar Doodle Box + Available Now Indicator */}
           <AvatarStatus onNavigate={handleNavClick} />
@@ -176,7 +176,7 @@ export const Header: React.FC<HeaderProps> = ({ activeRoute, onNavigate }) => {
             animate={{ y: 0, opacity: 1, x: '-50%' }}
             exit={{ y: -80, opacity: 0, x: '-50%' }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed top-4 left-1/2 z-50 w-[92%] max-w-[920px] px-4 sm:px-6 py-2.5 sm:py-3 rounded-[22px] bg-white/80 backdrop-blur-xl border border-white/90 shadow-[0_16px_40px_rgba(0,0,0,0.12),0_2px_8px_rgba(0,0,0,0.06)] flex items-center justify-between gap-3 sm:gap-6 ring-1 ring-black/5"
+            className="fixed top-4 left-1/2 z-50 w-[92%] max-w-[920px] px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-[22px] bg-white/80 backdrop-blur-xl border border-white/90 shadow-[0_16px_40px_rgba(0,0,0,0.12),0_2px_8px_rgba(0,0,0,0.06)] flex items-center justify-between gap-3 sm:gap-6 ring-1 ring-black/5"
           >
             {/* Left: Avatar Doodle + Available Now */}
             <AvatarStatus isCompact onNavigate={handleNavClick} />

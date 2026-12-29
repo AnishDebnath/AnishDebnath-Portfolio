@@ -93,7 +93,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
                 aria-label="View projects"
               >
                 <span>View projects</span>
-                <ArrowUpRight className="w-4 h-4 sm:w-4.5 sm:h-4.5 stroke-[2.5] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />
+                <ArrowUpRight className="w-4 h-4 sm:w-4.5 sm:h-4.5 stroke-[2.5] group-hover:rotate-45 transition-transform duration-300" />
               </DarkButton>
 
               <button
@@ -151,7 +151,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
               className="w-11 h-11 rounded-xl bg-white text-[#0d130d] hover:bg-[#f2512d] hover:text-white flex items-center justify-center shrink-0 transition-all active:scale-95 shadow-md group cursor-pointer"
               aria-label="Contact for project"
             >
-              <ArrowUpRight className="w-5 h-5 stroke-[2.5] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              <ArrowUpRight className="w-5 h-5 stroke-[2.5] group-hover:rotate-45 transition-transform duration-300" />
             </button>
           </motion.div>
 
