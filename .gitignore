@@ -3,10 +3,12 @@ node_modules/
 
 # Build outputs
 dist/
+dist-ssr/
 build/
 
-# Vite cache
+# Vite / tool caches
 .vite/
+.eslintcache
 *.tsbuildinfo
 
 # Vercel local
@@ -16,19 +18,21 @@ build/
 coverage/
 
 # Logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment files — commit only .env.example (never a real key/email)
+# Environment files — commit only .env.example
 .env
 .env.*
 !.env.example
+*.local
 
-# esbuild server bundle (legacy `clean` target)
-server.js
+# Keys / certs
+*.pem
 
 # Local agent skills / personal customizations
 .agents/
@@ -39,6 +43,7 @@ server.js
 .idea/
 .DS_Store
 Thumbs.db
+Desktop.ini
 
 # Misc
 *.swp
