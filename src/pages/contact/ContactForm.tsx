@@ -52,7 +52,7 @@ export const ContactForm: React.FC = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.7, ease: 'easeOut' }}
-                className="md:col-span-5 bg-[#060913] text-white rounded-[28px] p-8 sm:p-10 flex flex-col justify-between overflow-hidden min-h-[460px] shadow-sm relative"
+                className="md:col-span-5 bg-[#060913] text-white rounded-[28px] p-5 sm:p-7 flex flex-col justify-between overflow-hidden min-h-[460px] shadow-sm relative"
             >
                 {/* Background image covering whole div */}
                 <img
@@ -78,7 +78,7 @@ export const ContactForm: React.FC = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.7, ease: 'easeOut', delay: 0.1 }}
-                className="md:col-span-7 bg-white rounded-[28px] p-8 sm:p-10 border border-neutral-200/80 shadow-sm flex flex-col justify-between"
+                className="md:col-span-7 bg-white rounded-[28px] p-5 sm:p-7 border border-neutral-200/80 shadow-sm flex flex-col justify-between"
             >
                 {submitted ? (
                     <div className="text-center py-12 space-y-4 my-auto">
@@ -191,7 +191,7 @@ export const ContactForm: React.FC = () => {
                             <button
                                 type="submit"
                                 disabled={submitting}
-                                className="px-6 py-3 rounded-xl bg-[#f2512d] hover:bg-[#d94220] disabled:opacity-60 disabled:cursor-not-allowed text-white font-sans text-sm font-semibold flex items-center gap-2 transition-all duration-200 cursor-pointer shadow-md shadow-[#f2512d]/20 hover:shadow-lg hover:shadow-[#f2512d]/30 hover:-translate-y-0.5 active:translate-y-0"
+                                className="px-4 py-2 rounded-xl bg-[#f2512d] hover:bg-[#d94220] disabled:opacity-60 disabled:cursor-not-allowed text-white font-sans text-sm font-semibold flex items-center gap-2 transition-all duration-200 cursor-pointer shadow-md shadow-[#f2512d]/20 hover:shadow-lg hover:shadow-[#f2512d]/30 hover:-translate-y-0.5 active:translate-y-0"
                             >
                                 {submitting ? (
                                     <Loader2 className="w-4 h-4 animate-spin" />

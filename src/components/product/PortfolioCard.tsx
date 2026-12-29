@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { motion } from 'motion/react';
 import { CaseStudy } from '../../types';
 import { DarkButton } from '../ui/DarkButton';
@@ -131,7 +131,7 @@ export const PortfolioCard: React.FC<PortfolioCardProps> = ({ project, onNavigat
               onNavigate('portfolio-detail', project.id);
             }}
             roundedClassName="rounded-full"
-            className="w-full mt-3 py-2.5 px-4 text-xs sm:text-sm"
+            className="w-full mt-3 py-2 px-3 text-xs sm:text-sm"
           >
             <span>View Details</span>
           </DarkButton>

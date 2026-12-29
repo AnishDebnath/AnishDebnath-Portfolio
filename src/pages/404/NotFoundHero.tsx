@@ -63,7 +63,7 @@ export const NotFoundHero: React.FC<NotFoundHeroProps> = ({ onNavigate }) => {
             >
                 <button
                     onClick={() => onNavigate('home')}
-                    className="inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-xl bg-[#f2512d] hover:bg-[#d03a18] text-white font-sans text-sm font-semibold transition-all shadow-md active:scale-95 cursor-pointer group"
+                    className="inline-flex items-center justify-center gap-2.5 px-4 py-2 rounded-xl bg-[#f2512d] hover:bg-[#d03a18] text-white font-sans text-sm font-semibold transition-all shadow-md active:scale-95 cursor-pointer group"
                 >
                     <Home className="w-4.5 h-4.5 stroke-[2.2]" />
                     <span>Go to Home</span>

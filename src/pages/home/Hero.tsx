@@ -89,7 +89,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
             >
               <DarkButton
                 onClick={() => onNavigate('portfolio')}
-                className="px-6 py-3 sm:px-7 sm:py-3.5"
+                className="px-4 py-2 sm:px-5 sm:py-2.5"
                 aria-label="View projects"
               >
                 <span>View projects</span>
@@ -98,7 +98,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onNavigate }) => {
 
               <button
                 onClick={() => onNavigate('contact')}
-                className="px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl bg-transparent border border-neutral-400/80 text-[#0d130d] font-sans text-sm font-semibold hover:bg-white transition-all active:scale-95 cursor-pointer"
+                className="px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-transparent border border-neutral-400/80 text-[#0d130d] font-sans text-sm font-semibold hover:bg-white transition-all active:scale-95 cursor-pointer"
               >
                 Get in touch
               </button>

@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { PageRoute } from '../../types';
 import { CapabilitiesSection } from './Capabilities';
 import { WorkProcessSection } from '../../components/ui/WorkProcess';
@@ -35,14 +35,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             {/* NOW WORKING ON SECTION (DARK) */}
             <NowWorkingOnSection darkTheme={true} />
 
-            {/* WORK PROCESS SECTION (LIGHT) */}
-            <WorkProcessSection onNavigate={onNavigate} />
+            {/* CAPABILITIES SECTION (LIGHT) */}
+            <CapabilitiesSection onNavigate={onNavigate} darkTheme={false} />
 
             {/* PORTFOLIO SECTION (DARK) */}
             <PortfolioSection onNavigate={onNavigate} />
 
-            {/* CAPABILITIES SECTION (LIGHT) */}
-            <CapabilitiesSection onNavigate={onNavigate} darkTheme={false} />
+            {/* WORK PROCESS SECTION (LIGHT) */}
+            <WorkProcessSection onNavigate={onNavigate} />
 
             {/* TESTIMONIALS SECTION (LIGHT) */}
             <TestimonialsSection darkTheme={false} />

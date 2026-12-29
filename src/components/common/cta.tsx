@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion, useInView } from 'motion/react';
 import { PageRoute } from '../../types';
 import { MessageSquare, Clock, Calendar, Star, Zap, CheckCircle2 } from 'lucide-react';
@@ -45,7 +45,7 @@ export const CtaBanner: React.FC<CtaBannerProps> = ({ onNavigate, className = ''
           whileInView={{ opacity: 1, y: 0, scale: 1 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="relative rounded-[32px] sm:rounded-[44px] overflow-hidden border border-neutral-300/90 bg-[#f2efe6] bg-hero-grid p-6 sm:p-10 lg:p-12 shadow-xs"
+          className="relative rounded-[32px] sm:rounded-[44px] overflow-hidden border border-neutral-300/90 bg-[#f2efe6] bg-hero-grid p-4 sm:p-6 lg:p-8 shadow-xs"
         >
 
           {/* Subtle Corner Accents / Crosshairs */}
@@ -135,7 +135,7 @@ export const CtaBanner: React.FC<CtaBannerProps> = ({ onNavigate, className = ''
               {/* Book a Call Button (Exact matching style to Navbar "Let's Talk" button) */}
               <button
                 onClick={() => onNavigate('contact')}
-                className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-[#f2512d] hover:bg-[#d03a18] text-white text-sm sm:text-[15px] font-sans font-semibold tracking-wide transition-all duration-300 shadow-sm active:scale-95 group cursor-pointer shrink-0 hover:shadow-md hover:-translate-y-0.5"
+                className="inline-flex items-center justify-center gap-2 px-4 sm:px-4.5 py-2 sm:py-2.5 rounded-xl bg-[#f2512d] hover:bg-[#d03a18] text-white text-sm sm:text-[15px] font-sans font-semibold tracking-wide transition-all duration-300 shadow-sm active:scale-95 group cursor-pointer shrink-0 hover:shadow-md hover:-translate-y-0.5"
               >
                 <MessageSquare className="w-4 h-4 text-white fill-white/20 group-hover:scale-110 transition-transform" />
                 <span>Book a Call</span>

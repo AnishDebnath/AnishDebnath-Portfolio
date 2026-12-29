@@ -228,7 +228,7 @@ export const WorkProcessSection: React.FC<WorkProcessSectionProps> = ({ classNam
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.4 }}
                 transition={{ duration: 0.5, ease: 'easeOut', delay: 0.15 }}
-                className="lg:col-span-7 bg-white rounded-[24px] p-6 sm:p-8 lg:p-9 border border-neutral-200/90 shadow-sm flex flex-col justify-between relative overflow-hidden min-h-[300px]"
+                className="lg:col-span-7 bg-white rounded-[24px] p-4 sm:p-6 border border-neutral-200/90 shadow-sm flex flex-col justify-between relative overflow-hidden min-h-[300px]"
               >
 
                 <AnimatePresence mode="wait">

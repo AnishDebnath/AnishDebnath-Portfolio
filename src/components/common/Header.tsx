@@ -76,7 +76,7 @@ export const LetsTalkButton: React.FC<{ isCompact?: boolean; onNavigate: (route:
 }) => (
   <button
     onClick={() => onNavigate('contact')}
-    className={`inline-flex items-center gap-2 ${isCompact ? 'px-4 py-2 text-xs sm:text-sm' : 'px-5 py-2.5 text-sm sm:text-[15px]'
+    className={`inline-flex items-center gap-2 ${isCompact ? 'px-3 py-1.5 text-xs sm:text-sm' : 'px-3.5 py-2 text-sm sm:text-[15px]'
       } rounded-xl bg-[#f2512d] hover:bg-[#d03a18] text-white font-sans font-semibold tracking-wide transition-all shadow-sm active:scale-95 shrink-0`}
   >
     <MessageSquare className="w-4 h-4 text-white fill-white/20" />
@@ -157,7 +157,7 @@ export const Header: React.FC<HeaderProps> = ({ activeRoute, onNavigate }) => {
               <div className="pt-2">
                 <button
                   onClick={() => handleNavClick('contact')}
-                  className="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-[#f2512d] text-white text-sm font-sans font-medium tracking-wide hover:bg-[#d03a18] transition-colors"
+                  className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-xl bg-[#f2512d] text-white text-sm font-sans font-medium tracking-wide hover:bg-[#d03a18] transition-colors"
                 >
                   <MessageSquare className="w-4 h-4 text-white" />
                   <span>Let's Talk</span>

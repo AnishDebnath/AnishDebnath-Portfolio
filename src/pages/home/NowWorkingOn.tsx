@@ -57,7 +57,7 @@ export const NowWorkingOnSection: React.FC<NowWorkingOnSectionProps> = ({ darkTh
             return (
               <div
                 key={project.id}
-                className="relative bg-[#f2efe6] bg-hero-grid border-neutral-300 rounded-[32px] sm:rounded-[44px] border overflow-hidden shadow-sm min-h-[520px] sm:min-h-[560px] md:min-h-[600px] flex items-center justify-center py-8 sm:py-12"
+                className="relative bg-[#f2efe6] bg-hero-grid border-neutral-300 rounded-[32px] sm:rounded-[44px] border overflow-hidden shadow-sm min-h-[520px] sm:min-h-[560px] md:min-h-[600px] flex items-center justify-center py-5 sm:py-8"
               >
                 {/* 1. BACKGROUND SCROLLING MARQUEES (Upper goes Right-to-Left, Bottom goes Left-to-Right with tight gap between rows) */}
                 <div className="absolute inset-0 flex flex-col justify-center gap-3 sm:gap-5 py-12 sm:py-16 pointer-events-none overflow-hidden select-none">
@@ -93,7 +93,7 @@ export const NowWorkingOnSection: React.FC<NowWorkingOnSectionProps> = ({ darkTh
                   whileInView={{ opacity: 1, y: 0, scale: 1 }}
                   viewport={{ once: false, amount: 0.3 }}
                   transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-                  className="relative z-20 w-[290px] sm:w-[330px] md:w-[360px] aspect-[3/4] bg-white text-[#0d130d] rounded-[28px] sm:rounded-[34px] p-6 sm:p-8 border border-neutral-200/90 shadow-2xl flex flex-col justify-between"
+                  className="relative z-20 w-[290px] sm:w-[330px] md:w-[360px] aspect-[3/4] bg-white text-[#0d130d] rounded-[28px] sm:rounded-[34px] p-4 sm:p-6 border border-neutral-200/90 shadow-2xl flex flex-col justify-between"
                 >
                   {/* TOP SECTION: STATUS ROW + TITLE + DESCRIPTION */}
                   <div>
@@ -133,7 +133,7 @@ export const NowWorkingOnSection: React.FC<NowWorkingOnSectionProps> = ({ darkTh
                         window.open(project.liveUrl, '_blank', 'noopener,noreferrer');
                       }
                     }}
-                    className="w-full py-3 px-5 text-xs sm:text-sm mt-4"
+                    className="w-full py-2 px-3.5 text-xs sm:text-sm mt-4"
                   >
                     <span>Live Preview</span>
                     <ArrowUpRight className="w-4 h-4 group-hover:rotate-45 transition-transform duration-300" />

@@ -92,7 +92,7 @@ export const Stats: React.FC = () => {
                             hidden: { opacity: 0, y: 40 },
                             visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: 'easeOut' } }
                         }}
-                        className="bg-[#f5f2eb] rounded-[24px] p-7 sm:p-8 border border-dashed border-neutral-300 relative overflow-hidden flex flex-col justify-between min-h-[380px] shadow-2xs"
+                        className="bg-[#f5f2eb] rounded-[24px] p-5 sm:p-6 border border-dashed border-neutral-300 relative overflow-hidden flex flex-col justify-between min-h-[380px] shadow-2xs"
                     >
                         <div className="relative z-10 pointer-events-none">
                             <CountUp
@@ -192,7 +192,7 @@ export const Stats: React.FC = () => {
                             hidden: { opacity: 0, y: 40 },
                             visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: 'easeOut' } }
                         }}
-                        className="bg-[#0d130d] text-white rounded-[24px] p-7 sm:p-8 border border-dashed border-neutral-800 relative overflow-hidden flex flex-col justify-between min-h-[380px] shadow-md"
+                        className="bg-[#0d130d] text-white rounded-[24px] p-5 sm:p-6 border border-dashed border-neutral-800 relative overflow-hidden flex flex-col justify-between min-h-[380px] shadow-md"
                     >
                         <div>
                             <CountUp
@@ -274,7 +274,7 @@ export const Stats: React.FC = () => {
                             hidden: { opacity: 0, y: 40 },
                             visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: 'easeOut' } }
                         }}
-                        className="bg-[#f5f2eb] rounded-[24px] p-7 sm:p-8 border border-dashed border-neutral-300 relative overflow-hidden flex flex-col justify-between min-h-[380px] shadow-2xs"
+                        className="bg-[#f5f2eb] rounded-[24px] p-5 sm:p-6 border border-dashed border-neutral-300 relative overflow-hidden flex flex-col justify-between min-h-[380px] shadow-2xs"
                     >
                         <div>
                             <CountUp
