@@ -6,10 +6,15 @@
  */
 
 import { useEffect, useId, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
-import { Sparkles } from 'lucide-react';
+import { CheckCircle2, Clock, Sparkles } from 'lucide-react';
 import { SectionHeader } from '../common/SectionHeader';
 
-export type ProcessStep = { title: string; description: string };
+export type ProcessStep = {
+  title: string;
+  duration?: string;
+  description: string;
+  deliverables?: string[];
+};
 
 export type ProcessStepperProps = {
   heading?: string;
@@ -23,25 +28,63 @@ export type ProcessStepperProps = {
 export const PROCESS_STEPS: ProcessStep[] = [
   {
     title: 'Meeting & briefing',
-    description: 'A first call to agree on the goal and what success looks like.',
+    duration: '1–2 Days',
+    description:
+      'A focused kickoff call to align on your business goals, target audience, and project scope. We gather requirements, map core objectives, and agree on what success looks like.',
+    deliverables: [
+      'Kickoff Conversation',
+      'Project Requirements',
+      'Success Goals',
+      'Scope & Timeline',
+    ],
   },
   {
     title: 'Design strategy',
-    description: 'Before any screens, we map the user journey and agree on the look with a moodboard.',
+    duration: '3–5 Days',
+    description:
+      'Before building any screens, we map the user journey, explore visual directions with a moodboard, and establish the typography, color palette, and layout system.',
+    deliverables: [
+      'User Journey Map',
+      'Visual Moodboard',
+      'Creative Direction',
+      'Design System',
+    ],
   },
   {
     title: 'Prototype in code',
+    duration: '4–5 Days',
     description:
-      'Your key flows become a working prototype within days, ready to try on any device and share with your team before anything is final.',
+      'Your key flows, UI controls, and form interactions become a live clickable prototype in code. Test it on any device and gather team feedback before anything is locked in.',
+    deliverables: [
+      'Key User Flows',
+      'Interactive UI Controls',
+      'Working Form Fields',
+      'Team Review Preview',
+    ],
   },
   {
     title: 'Production build',
+    duration: '1–2 Weeks',
     description:
-      'The approved prototype becomes the real product, with responsive layouts, accessibility built in, and every error handled.',
+      'The approved prototype is engineered into the full production product with responsive layouts across every screen size, built-in accessibility, and complete error handling.',
+    deliverables: [
+      'Responsive Layouts',
+      'Accessibility Built In',
+      'Error Handling',
+      'Optimized Performance',
+    ],
   },
   {
     title: 'Testing & launch',
-    description: 'We test every screen and state, then deploy live with full handoff.',
+    duration: '2–3 Days',
+    description:
+      'We test every screen, interaction, and edge case across browsers and devices, then deploy live with clean handoff documentation and 30-day post-launch support.',
+    deliverables: [
+      'Cross-Browser QA',
+      'Live Deployment',
+      'Full Handoff',
+      '30-Day Support',
+    ],
   },
 ];
 
@@ -750,7 +793,7 @@ export function ProcessStepper({
 
           <div
             ref={trackRef}
-            className="relative mt-4 h-[52px] w-full rounded-full bg-white border border-neutral-300 shadow-xs [.is-compact_&]:mt-[72px]"
+            className="relative mt-4 h-[52px] w-full rounded-2xl bg-white border border-neutral-300 shadow-xs [.is-compact_&]:mt-[72px]"
           >
             <svg width="0" height="0" className="absolute" aria-hidden="true">
               <filter
@@ -774,7 +817,6 @@ export function ProcessStepper({
             />
             <div
               className="pointer-events-none absolute inset-x-0 -inset-y-6"
-              style={{ filter: `url(#${uid}-goo)` }}
               aria-hidden="true"
             >
               {list.map((_, i) => (
@@ -783,16 +825,16 @@ export function ProcessStepper({
                   ref={(el) => {
                     bdotsRef.current[i] = el;
                   }}
-                  className="ps-bdot absolute top-[38px] -ml-3 size-6 rounded-full bg-[#f2512d]"
+                  className="ps-bdot absolute top-[38px] -ml-3 size-6 rounded-md bg-[#f2512d]"
                 />
               ))}
               <span
                 ref={neckRef}
-                className="absolute left-0 top-[calc(50px-var(--nh,0px)/2)] h-[var(--nh,0px)] rounded-full bg-[#f2512d]"
+                className="absolute left-0 top-[calc(50px-var(--nh,0px)/2)] h-[var(--nh,0px)] rounded-sm bg-[#f2512d]"
               />
               <span
                 ref={blobRef}
-                className="absolute left-0 top-8 h-9 rounded-full bg-[#f2512d]"
+                className="absolute left-0 top-8 h-9 rounded-lg bg-[#f2512d]"
               />
             </div>
 
@@ -806,7 +848,7 @@ export function ProcessStepper({
                     type="button"
                     onClick={() => goTo(i)}
                     aria-label={`Step ${i + 1}: ${s.title}`}
-                    className="absolute top-[14px] -ml-3 grid size-6 cursor-pointer place-items-center rounded-full border-0 bg-white p-0 text-[11px] leading-[1.2] tracking-[.02em] text-neutral-500 ring-1 ring-inset ring-neutral-300 hover:text-[#0d130d] hover:ring-[#f2512d]/60 focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-[#f2512d] [&.is-ahead]:opacity-0 [&.is-covered]:opacity-0 [&.is-here.is-here]:!text-transparent [&.is-past]:!bg-transparent [&.is-past]:!text-white [&.is-past]:!ring-0"
+                    className="absolute top-[14px] -ml-3 grid size-6 cursor-pointer place-items-center rounded-md border-0 bg-white p-0 text-[11px] leading-[1.2] tracking-[.02em] text-neutral-500 ring-1 ring-inset ring-neutral-300 hover:text-[#0d130d] hover:ring-[#f2512d]/60 focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-[#f2512d] [&.is-ahead]:opacity-0 [&.is-covered]:opacity-0 [&.is-here.is-here]:!text-transparent [&.is-past]:!bg-transparent [&.is-past]:!text-white [&.is-past]:!ring-0"
                     style={{
                       fontFamily: MONO,
                       transition: `background-color .28s ${HOVER},box-shadow .28s ${HOVER},color .28s ${HOVER},opacity .16s ${EASE}`,
@@ -825,7 +867,7 @@ export function ProcessStepper({
             >
               <span
                 ref={numRef}
-                className="ps-num absolute left-0 top-[6px] grid size-6 place-items-center rounded-full bg-white/20 text-[11px] leading-[1.2] tracking-[.02em]"
+                className="ps-num absolute left-0 top-[6px] grid size-6 place-items-center rounded-md bg-white/20 text-[11px] leading-[1.2] tracking-[.02em]"
                 style={{ fontFamily: MONO }}
               />
               <span
@@ -840,7 +882,7 @@ export function ProcessStepper({
             <span
               ref={tipRef}
               aria-hidden="true"
-              className="ps-tip absolute bottom-[calc(100%+14px)] left-1/2 hidden -translate-x-1/2 whitespace-nowrap rounded-full bg-[#f2512d] px-4 py-1.5 text-[14px] font-semibold leading-[1.3] text-white [.is-compact_&]:block"
+              className="ps-tip absolute bottom-[calc(100%+14px)] left-1/2 hidden -translate-x-1/2 whitespace-nowrap rounded-lg bg-[#f2512d] px-4 py-1.5 text-[14px] font-semibold leading-[1.3] text-white [.is-compact_&]:block"
             />
             <span
               ref={measureRef}
@@ -871,9 +913,8 @@ export function ProcessStepper({
                 <article
                   key={i}
                   aria-hidden={!on}
-                  className={`[grid-area:1/1] grid grid-cols-1 gap-3 sm:gap-4 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] ${
-                    on ? '' : 'pointer-events-none'
-                  }`}
+                  className={`[grid-area:1/1] grid grid-cols-1 gap-3 sm:gap-4 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] ${on ? '' : 'pointer-events-none'
+                    }`}
                 >
                   <div
                     className="ps-text order-2 flex flex-col justify-between p-4 sm:p-5 md:order-none"
@@ -881,28 +922,43 @@ export function ProcessStepper({
                   >
                     <div className="flex items-center justify-between gap-3">
                       <span
-                        className="grid size-9 place-items-center rounded-xl bg-[#0d130d] text-[12px] font-semibold tracking-[.04em] text-white shadow-sm"
+                        className="grid size-9 shrink-0 place-items-center rounded-md bg-[#0d130d] text-[12px] font-semibold tracking-[.04em] text-white shadow-sm"
                         style={{ fontFamily: MONO }}
                       >
                         0{i + 1}
                       </span>
-                      <span className="font-mono-tag text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#e74723]">
-                        Step 0{i + 1} / 0{list.length}
-                      </span>
+                      {s.duration && (
+                        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-md border border-neutral-200 bg-[#f5f5f5] px-2.5 py-1.5 font-mono-tag text-[11px] font-semibold text-[#0d130d]">
+                          <Clock className="h-3.5 w-3.5 text-[#f2512d]" />
+                          <span>{s.duration}</span>
+                        </span>
+                      )}
                     </div>
-                    <div className="mt-8 md:mt-auto space-y-2">
+                    <div className="mt-6 md:mt-auto space-y-2.5">
                       <h3 className="font-display text-2xl sm:text-3xl font-normal uppercase leading-[1.1] tracking-tight text-[#0d130d]">
                         <Words text={s.title} />
                       </h3>
-                      <p className="max-w-[36ch] text-pretty font-sans text-sm leading-relaxed text-neutral-600">
+                      <p className="max-w-[40ch] text-pretty font-sans text-sm leading-relaxed text-neutral-600">
                         {s.description}
                       </p>
+                      {s.deliverables && s.deliverables.length > 0 && (
+                        <div className="pt-4 mt-4 border-t border-neutral-200/80 flex flex-wrap items-center gap-1.5">
+                          {s.deliverables.map((item, dIdx) => (
+                            <span
+                              key={dIdx}
+                              className="inline-flex items-center gap-1.5 rounded-md border border-neutral-200 bg-[#f5f5f5] px-2.5 py-1 text-[11px] font-sans font-medium text-[#0d130d]"
+                            >
+                              <CheckCircle2 className="h-3 w-3 shrink-0 text-[#f2512d]" />
+                              {item}
+                            </span>
+                          ))}
+                        </div>
+                      )}
                     </div>
                   </div>
                   <div
-                    className={`relative max-h-[50svh] w-full justify-self-end overflow-hidden rounded-xl border border-neutral-300/80 text-[#0d130d] ${
-                      on ? 'bg-[#f2efe6] bg-hero-grid' : ''
-                    }`}
+                    className={`relative max-h-[50svh] w-full justify-self-end overflow-hidden rounded-2xl border border-neutral-300/80 text-[#0d130d] ${on ? 'bg-[#f2efe6] bg-hero-grid' : ''
+                      }`}
                     style={{
                       aspectRatio: '616 / 486',
                       transform: on ? 'none' : 'scale(.98)',
