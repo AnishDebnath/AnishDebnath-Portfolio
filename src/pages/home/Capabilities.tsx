@@ -118,9 +118,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
 
   return (
     <section
-      className={`relative py-12 sm:py-16 ${
-        darkTheme ? 'bg-[#060913] text-white' : 'bg-[#f5f5f5] text-[#0d130d]'
-      }`}
+      className={`relative py-12 sm:py-16 ${darkTheme ? 'bg-[#060913] text-white' : 'bg-[#f5f5f5] text-[#0d130d]'
+        }`}
     >
       {darkTheme && (
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -171,9 +170,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
             <div className="mb-4 flex items-start justify-between gap-4 relative z-10">
               <div>
                 <div
-                  className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${
-                    darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
-                  }`}
+                  className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
+                    }`}
                 >
                   01 / Web Design
                 </div>
@@ -190,11 +188,10 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
                   type="button"
                   onClick={() => setMobilePreview(false)}
                   aria-label="Desktop preview"
-                  className={`relative p-1.5 rounded-md transition-colors cursor-pointer ${
-                    !mobilePreview
-                      ? 'text-[#0d130d]'
-                      : 'text-neutral-400 hover:text-neutral-700'
-                  }`}
+                  className={`relative p-1.5 rounded-md transition-colors cursor-pointer ${!mobilePreview
+                    ? 'text-[#0d130d]'
+                    : 'text-neutral-400 hover:text-neutral-700'
+                    }`}
                 >
                   {!mobilePreview && (
                     <motion.span
@@ -209,11 +206,10 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
                   type="button"
                   onClick={() => setMobilePreview(true)}
                   aria-label="Mobile preview"
-                  className={`relative p-1.5 rounded-md transition-colors cursor-pointer ${
-                    mobilePreview
-                      ? 'text-[#0d130d]'
-                      : 'text-neutral-400 hover:text-neutral-700'
-                  }`}
+                  className={`relative p-1.5 rounded-md transition-colors cursor-pointer ${mobilePreview
+                    ? 'text-[#0d130d]'
+                    : 'text-neutral-400 hover:text-neutral-700'
+                    }`}
                 >
                   {mobilePreview && (
                     <motion.span
@@ -234,9 +230,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
               <motion.div
                 layout
                 transition={{ type: 'spring', stiffness: 260, damping: 28 }}
-                className={`relative bg-white rounded-xl border border-neutral-200/90 shadow-[0_16px_38px_rgba(13,19,13,0.10),0_4px_12px_rgba(13,19,13,0.04)] ${
-                  mobilePreview ? 'w-[175px]' : 'w-full max-w-[460px]'
-                }`}
+                className={`relative bg-white rounded-xl border border-neutral-200/90 shadow-[0_16px_38px_rgba(13,19,13,0.10),0_4px_12px_rgba(13,19,13,0.04)] ${mobilePreview ? 'w-[175px]' : 'w-full max-w-[460px]'
+                  }`}
               >
                 {/* Cursor anchored to the browser resize edge */}
                 <DesignerCursor
@@ -275,9 +270,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
 
                   {/* Mini Hero */}
                   <div
-                    className={`rounded-lg bg-slate-50 border border-slate-200/80 grid gap-2 items-center ${
-                      mobilePreview ? 'p-2.5 grid-cols-1 text-center' : 'p-3 grid-cols-[1.2fr_1fr]'
-                    }`}
+                    className={`rounded-lg bg-slate-50 border border-slate-200/80 grid gap-2 items-center ${mobilePreview ? 'p-2.5 grid-cols-1 text-center' : 'p-3 grid-cols-[1.2fr_1fr]'
+                      }`}
                   >
                     <div className={`space-y-1.5 ${mobilePreview ? 'flex flex-col items-center' : ''}`}>
                       <span className="inline-block font-mono-tag text-[7.5px] uppercase tracking-wider text-indigo-600 bg-indigo-50 px-1.5 py-0.5 rounded">
@@ -310,9 +304,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
                         className="rounded-md border border-slate-200/80 p-1.5 space-y-1 bg-slate-50/70"
                       >
                         <div
-                          className={`w-3 h-3 rounded ${
-                            idx === 0 ? 'bg-indigo-200' : idx === 1 ? 'bg-sky-200' : 'bg-emerald-200'
-                          }`}
+                          className={`w-3 h-3 rounded ${idx === 0 ? 'bg-indigo-200' : idx === 1 ? 'bg-sky-200' : 'bg-emerald-200'
+                            }`}
                         />
                         <div className="w-4/5 h-1.5 rounded bg-slate-300" />
                       </div>
@@ -344,9 +337,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
           >
             <div className="mb-4 relative z-10">
               <div
-                className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${
-                  darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
-                }`}
+                className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
+                  }`}
               >
                 02 / Branding
               </div>
@@ -453,9 +445,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
                               type="button"
                               onClick={() => setPaletteIdx(i)}
                               aria-label={`Select ${item.label} swatch`}
-                              className={`w-3.5 h-3.5 rounded-full border border-white/40 shadow-xs transition-transform duration-200 ${
-                                isSelected ? 'scale-125 ring-1 ring-white' : 'opacity-75 hover:opacity-100'
-                              }`}
+                              className={`w-3.5 h-3.5 rounded-full border border-white/40 shadow-xs transition-transform duration-200 ${isSelected ? 'scale-125 ring-1 ring-white' : 'opacity-75 hover:opacity-100'
+                                }`}
                               style={{ backgroundColor: item.hex }}
                             />
                             {isSelected && (
@@ -497,9 +488,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
           >
             <div className="mb-4 relative z-10">
               <div
-                className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${
-                  darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
-                }`}
+                className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
+                  }`}
               >
                 03 / Product Design
               </div>
@@ -545,11 +535,10 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
 
                     <div className="space-y-1.5">
                       <div
-                        className={`relative flex items-center justify-between rounded-lg border px-2.5 py-1.5 text-[10px] transition-colors duration-300 ${
-                          activeFrame === 0
-                            ? 'border-[#0D99FF]/50 bg-[#0D99FF]/8 text-[#0d130d] font-semibold'
-                            : 'border-neutral-200 text-neutral-600'
-                        }`}
+                        className={`relative flex items-center justify-between rounded-lg border px-2.5 py-1.5 text-[10px] transition-colors duration-300 ${activeFrame === 0
+                          ? 'border-[#0D99FF]/50 bg-[#0D99FF]/8 text-[#0d130d] font-semibold'
+                          : 'border-neutral-200 text-neutral-600'
+                          }`}
                       >
                         <span>{activeFrame === 0 ? 'Express Pay' : 'Design System'}</span>
                         <Check className="w-3 h-3 text-[#0D99FF]" />
@@ -563,11 +552,10 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
                         )}
                       </div>
                       <div
-                        className={`relative flex items-center justify-between rounded-lg border px-2.5 py-1.5 text-[10px] transition-colors duration-300 ${
-                          activeFrame === 1
-                            ? 'border-[#0D99FF]/50 bg-[#0D99FF]/8 text-[#0d130d] font-semibold'
-                            : 'border-neutral-200 text-neutral-600'
-                        }`}
+                        className={`relative flex items-center justify-between rounded-lg border px-2.5 py-1.5 text-[10px] transition-colors duration-300 ${activeFrame === 1
+                          ? 'border-[#0D99FF]/50 bg-[#0D99FF]/8 text-[#0d130d] font-semibold'
+                          : 'border-neutral-200 text-neutral-600'
+                          }`}
                       >
                         <span>{activeFrame === 0 ? 'Order Summary' : 'Dev Handoff'}</span>
                         <Check className="w-3 h-3 text-emerald-500" />
@@ -612,9 +600,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
           >
             <div className="mb-4 relative z-10">
               <div
-                className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${
-                  darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
-                }`}
+                className={`font-mono-tag text-[11px] font-bold uppercase tracking-[0.12em] mb-0.5 ${darkTheme ? 'text-[#ff7354]' : 'text-[#d93d1a]'
+                  }`}
               >
                 04 / Development
               </div>
@@ -648,9 +635,8 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
                     return (
                       <div
                         key={line.num}
-                        className={`relative flex items-center gap-2.5 px-1.5 rounded transition-colors duration-300 ${
-                          isHighlighted ? 'bg-white/10' : 'bg-transparent'
-                        }`}
+                        className={`relative flex items-center gap-2.5 px-1.5 rounded transition-colors duration-300 ${isHighlighted ? 'bg-white/10' : 'bg-transparent'
+                          }`}
                       >
                         <span className="w-3 text-right text-neutral-600 select-none shrink-0">
                           {line.num}
