@@ -36,7 +36,7 @@ export const SectionHeader: React.FC<SectionHeaderProps> = ({
         
         {/* Left: Icon Squircle + Title */}
         <div className="flex items-center gap-4 shrink-0 group/header cursor-pointer">
-          <div className="w-12 h-12 rounded-2xl bg-[#f2512d] flex items-center justify-center shrink-0 text-white shadow-xs -rotate-6 group-hover/header:rotate-0 hover:rotate-0 transition-transform duration-300">
+          <div className="w-9 h-9 rounded-md bg-[#f2512d] flex items-center justify-center shrink-0 text-white shadow-xs -rotate-6 group-hover/header:rotate-0 hover:rotate-0 transition-transform duration-300">
             {icon || (
               <svg className="w-6 h-6 stroke-[2.2]" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                 <rect x="3" y="3" width="18" height="18" rx="4" strokeWidth="2"/>
